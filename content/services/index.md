@@ -82,7 +82,7 @@ showAuthor: false
       {{< service name="Sonarr" icon="sonarr.png" href="https://sonarr.efym.net" description="Download TV shows" >}}
       {{< service name="Prowlarr" icon="prowlarr.png" href="https://prowlarr.efym.net" description="Index manager" >}}
       {{< service name="Pinchflat" icon="pinchflat.png" href="https://pinchflat.efym.net" description="YouTube downloader" >}}
-      {{< service name="qBittorrent" icon="qbittorrent.png" href="https://dl.efym.net" description="Torrent client" >}}
+      {{< service name="qui" icon="qui.png" href="https://dl.efym.net" description="Torrent client" >}}
     </div>
   </div>
 
